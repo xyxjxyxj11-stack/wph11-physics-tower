@@ -1,0 +1,16 @@
+[
+  {
+    "version": "v0.1.0",
+    "sha256": {
+      "index.html": "f0fa0790d8a0ee7975928b33c9678e792a37e555c21b7fe46cfab6949b486551",
+      "app.js": "ec0cede053b69188b3526f8f232c585d518da056b7c89dcae73c3e89b53319d3"
+    }
+  },
+  {
+    "version": "v2.0.0",
+    "sha256": {
+      "index.html": "d52fdee7d80def6e97dbdf55c0c12b4231b2f7c45e970c13a014a99655fb4223",
+      "app.js": "db7aca045fa4e50b9c716c516c2706f68963d64d6f4f4cf6967989b09827ec86"
+    }
+  }
+]
