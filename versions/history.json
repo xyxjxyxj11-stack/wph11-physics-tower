@@ -12,5 +12,12 @@
       "index.html": "d52fdee7d80def6e97dbdf55c0c12b4231b2f7c45e970c13a014a99655fb4223",
       "app.js": "db7aca045fa4e50b9c716c516c2706f68963d64d6f4f4cf6967989b09827ec86"
     }
+  },
+  {
+    "version": "v2.0.1",
+    "sha256": {
+      "index.html": "0b7861fe2da474b6119527f32a67066f96bf7720734d90f7c05d7a65d66445ac",
+      "app.js": "17e4221d9ff629dfd770641e378f9b24d939b07456b3517984b1794615b51b30"
+    }
   }
 ]
