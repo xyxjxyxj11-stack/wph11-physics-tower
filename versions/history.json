@@ -33,5 +33,12 @@
       "index.html": "8bb1bbddb70a7e717bf586c593c2404f2b391adee4e032fd9243cfea49c602eb",
       "app.js": "66dbe05b26c328c6239e75f1fe3a7a2814801b11231ed4ab3ea37549738d5652"
     }
+  },
+  {
+    "version": "v2.1.2",
+    "sha256": {
+      "index.html": "2166f28bcc3b057ff34abbb114b2cf32d1f6bc24eca46d585ab9079b0d60f6f0",
+      "app.js": "743ed824d14490b2bc972f7dec4945c10ad86429530f0edfd743f49d0990529e"
+    }
   }
 ]
