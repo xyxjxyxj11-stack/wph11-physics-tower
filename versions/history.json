@@ -47,5 +47,12 @@
       "index.html": "a7b769adb66cdf2f6766096174616ae79a9613350beafc2c2537ac255cb3176e",
       "app.js": "1375b0c8bdb372a4df4d167533d48746810488385d965cd0707a942e716d5c8d"
     }
+  },
+  {
+    "version": "v2.2.1",
+    "sha256": {
+      "index.html": "f7c7d73aea8c655ac255d69d0efc3e18612213ba6ad3493f7a63a9afe9d522db",
+      "app.js": "0fc234ff1ab520d7f36bdcf68229b4594806a4ed1f97958173131da7f0271203"
+    }
   }
 ]
