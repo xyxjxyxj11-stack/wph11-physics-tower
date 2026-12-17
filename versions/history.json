@@ -19,5 +19,12 @@
       "index.html": "0b7861fe2da474b6119527f32a67066f96bf7720734d90f7c05d7a65d66445ac",
       "app.js": "17e4221d9ff629dfd770641e378f9b24d939b07456b3517984b1794615b51b30"
     }
+  },
+  {
+    "version": "v2.1.0",
+    "sha256": {
+      "index.html": "8a69cb3ec57cc12098684610a30267d805de89af2d30be8112a8dc25fc32bc0f",
+      "app.js": "b3f1017859c96cfc0d93ee248346b980d3ac06cc255552353202c304b85d64e7"
+    }
   }
 ]
