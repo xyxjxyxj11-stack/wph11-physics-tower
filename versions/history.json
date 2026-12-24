@@ -75,5 +75,12 @@
       "index.html": "79acd8473d4b9228043650278a2314ede92bfb970440c3f117691487af901ea7",
       "app.js": "e72b432d609e15073d862d052c3ead011e13827aa1b81daab54db4f4a8d95787"
     }
+  },
+  {
+    "version": "v4.0.0",
+    "sha256": {
+      "index.html": "b63aa477ab73a628e19914dcbb6b7c8b01aee8b33658238417c5e04e760b1ba1",
+      "app.js": "78023d6f1ceabaf087ef9aeb3b5dc221e7487ca7793cf4aabdb91a32ab47fa59"
+    }
   }
 ]
