@@ -82,5 +82,12 @@
       "index.html": "b63aa477ab73a628e19914dcbb6b7c8b01aee8b33658238417c5e04e760b1ba1",
       "app.js": "78023d6f1ceabaf087ef9aeb3b5dc221e7487ca7793cf4aabdb91a32ab47fa59"
     }
+  },
+  {
+    "version": "v5.0.0",
+    "sha256": {
+      "index.html": "abc1c50b3ed93968a62d6331165f4a09cd76e393ed599af62ce93b564220505e",
+      "app.js": "98a70b4ead446f44b566cfb1d1a7e25948bf4b4f3df00a5bfdc50426373f5b80"
+    }
   }
 ]
