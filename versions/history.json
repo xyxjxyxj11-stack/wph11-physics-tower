@@ -96,5 +96,12 @@
       "index.html": "dc990322ad5a782cfeae9a19fcd54dfd43a5204980d4f79689a8e0c96d2659be",
       "app.js": "7d8e9a9bb84194a446b2eaa57989d567b0eda45324e42e7cd2648317eae08060"
     }
+  },
+  {
+    "version": "v5.2.0",
+    "sha256": {
+      "index.html": "ecaf0b38e569da91a972834b0a475dbca264a7e09c098b0f4050d9d7cfc5ba96",
+      "app.js": "1cdc64e610fcf22503bfe5c7ab96fc754e2878135673116813a32bcccd1c20d7"
+    }
   }
 ]
