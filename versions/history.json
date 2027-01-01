@@ -110,5 +110,12 @@
       "index.html": "1b2f0d31a9e72e98ceaee818ccb65ac6289bb2baa8446a21cc9f763c63f28f66",
       "app.js": "e697c5ee40caeed81925b3266da815fb92e737bd7e867195ea43cbef914a2a78"
     }
+  },
+  {
+    "version": "v5.4.0",
+    "sha256": {
+      "index.html": "15bba1238531706b29e58aaabd03acffd8f95b24b0fd3c166a53bb03479cbacb",
+      "app.js": "ec3e838732046bba19e93c3e76251d2108b603f6fd1a3f289585394638ff3208"
+    }
   }
 ]
